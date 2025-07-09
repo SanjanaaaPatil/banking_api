@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  client: one
+  bank_account: one
+  name: MyString
+  account_number: MyString
+  approved: false
+
+two:
+  client: two
+  bank_account: two
+  name: MyString
+  account_number: MyString
+  approved: false
